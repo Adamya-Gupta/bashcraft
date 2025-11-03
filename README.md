@@ -22,6 +22,7 @@ BashCraft is a student-driven technology club dedicated to fostering a community
 - [TypeScript](https://www.typescriptlang.org/) - Type-safe JavaScript
 - [Prisma](https://www.prisma.io/) - Next-generation ORM
 - [TailwindCSS](https://tailwindcss.com/) - CSS Framework
+- [NeonDB](https://neon.com/) - serverless PostgreSQL database platform
 
 ## ⚙️Installation & Setup
 
@@ -43,7 +44,13 @@ pnpm install
 To run this project, you will need to add the following environment variables to your `.env` file
 
 ```env
-DATABASE_URL="your-database-url"
+DATABASE_URL=
+RESEND_API_KEY = 
+GOOGLE_CLIENT_ID = 
+GOOGLE_CLIENT_SECRET = 
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+AUTH_SECRET=
 ```
 
 ### Step 4: Run Development Servers
@@ -69,7 +76,6 @@ This project is deployed on [Vercel](https://vercel.com/).
 
 ## 🙏 Acknowledgments
 - Thanks to all club members who contribute to this project
-- Built with ❤️ by the BashCraft Club community
 - Special thanks to our faculty advisors and sponsors
 
 --- 
